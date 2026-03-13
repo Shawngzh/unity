@@ -1,0 +1,20 @@
+{
+  "name": "uni-match3",
+  "appid": "__UNI__MATCH3_DEMO",
+  "description": "uni-app match-3 game scaffold",
+  "versionName": "0.1.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "app-plus": {
+    "usingComponents": true
+  },
+  "h5": {
+    "title": "uni-match3"
+  },
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false
+    }
+  }
+}

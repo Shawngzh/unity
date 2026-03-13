@@ -1,0 +1,18 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "消消乐",
+        "navigationBarBackgroundColor": "#f6f4ef",
+        "navigationBarTextStyle": "black"
+      }
+    }
+  ],
+  "globalStyle": {
+    "backgroundColor": "#f6f4ef",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-match3",
+    "navigationBarBackgroundColor": "#f6f4ef"
+  }
+}
